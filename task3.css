@@ -1,0 +1,56 @@
+#top{
+    background-color: yellow;
+    margin: 0px;
+}
+
+.banner{
+    height: 400px;
+    width: auto;
+    background-image: url("./banner\ img.jpg");
+    background-color:lightgreen;
+    background-size: cover;
+    text-align: center;
+    padding-top:100px;
+    background-attachment: fixed;
+    
+}
+
+.parent{
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+}
+
+.main{
+    border: 2px solid black;
+    background-color: skyblue;
+    margin-left:50px ;
+    text-align: center;
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.button{
+    background-color: green;
+    color: aliceblue;
+}
+
+.button1{
+    background-color: green;
+    color: aliceblue;
+}
+
+.main:hover{
+    background: linear-gradient(orange,red);
+}
+.button:hover{
+    background: linear-gradient(green,orange);
+}
+
+.footer{
+    background-color: black;
+    margin-bottom: 500px;
+}
+
+
